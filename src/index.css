@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+@import "./styles/style.css";
+@import "./styles/nav-foot.css";
+@import "./styles/about-us.css";
+@import "./styles/services.css";
+@import "./styles/projects-page.css";
+@import "./styles/certificates.css";
+@import "./styles/admin.css";
+
+html.lenis {
+  scroll-behavior: auto;
+}
